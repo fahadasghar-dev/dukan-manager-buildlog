@@ -174,3 +174,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-11-28 21:17 - D-605: SchoolPrime My pictures in the paper picture picker, drawn KG body pictures, menu arrow visible on hover
 - 2026-11-28 23:59 - D-606: SchoolPrime Urdu button types whole words from the name dictionary, text never under the button
 - 2026-11-29 03:03 - D-606: SchoolPrime Iqra auto Urdu on, Urdu button on every form box, letterhead result card full sheet
+- 2026-11-29 03:10 - D-607: ADMIN new SchoolPrime school asks the school type
