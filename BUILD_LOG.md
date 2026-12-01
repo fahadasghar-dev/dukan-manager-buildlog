@@ -176,3 +176,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-11-29 03:03 - D-606: SchoolPrime Iqra auto Urdu on, Urdu button on every form box, letterhead result card full sheet
 - 2026-11-29 03:10 - D-607: ADMIN new SchoolPrime school asks the school type
 - 2026-11-30 15:55 - D-608: library scan box label no longer overlaps the placeholder
+- 2026-12-01 16:38 - D-609: ADMIN customer ledger tab, advance payments, extra bill payment kept as ledger credit
