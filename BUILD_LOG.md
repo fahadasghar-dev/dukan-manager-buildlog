@@ -178,3 +178,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-11-30 15:55 - D-608: library scan box label no longer overlaps the placeholder
 - 2026-12-01 16:38 - D-609: ADMIN customer ledger tab, advance payments, extra bill payment kept as ledger credit
 - 2026-12-03 17:51 - D-613: SchoolPrime fee chart in thousand for small schools (was 0.0), unit in legend
+- 2026-12-06 12:17 - D-620: HandsetPrime black and orange theme, Supplier wording, Owner's Drawings account
