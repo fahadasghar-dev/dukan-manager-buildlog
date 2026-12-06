@@ -181,3 +181,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-06 12:17 - D-620: HandsetPrime black and orange theme, Supplier wording, Owner's Drawings account
 - 2026-12-06 21:12 - D-622: HandsetPrime Setup lists (12 pages) list query fixed - Something went wrong error
 - 2026-12-06 23:23 - D-622: HandsetPrime Brands and Models list query fixed; page sweep waits for lists and catches more errors
+- 2026-12-07 01:05 - D-622..D-628: HandsetPrime trade-in payout and full phone details, Day Statement, Party and Group Statement, summary cards on all lists, tile menu and glass cards, clearer menu names, IMEI search and list filters
