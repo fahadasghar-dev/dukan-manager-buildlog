@@ -180,3 +180,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-03 17:51 - D-613: SchoolPrime fee chart in thousand for small schools (was 0.0), unit in legend
 - 2026-12-06 12:17 - D-620: HandsetPrime black and orange theme, Supplier wording, Owner's Drawings account
 - 2026-12-06 21:12 - D-622: HandsetPrime Setup lists (12 pages) list query fixed - Something went wrong error
+- 2026-12-06 23:23 - D-622: HandsetPrime Brands and Models list query fixed; page sweep waits for lists and catches more errors
