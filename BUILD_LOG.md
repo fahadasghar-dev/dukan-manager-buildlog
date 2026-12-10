@@ -187,3 +187,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-10 11:23 - D-633: Data Guard switchover scripts for Contabo and Hostinger (written, not installed)
 - 2026-12-10 13:12 - D-635: owner guide (Word) for failover and going back
 - 2026-12-10 15:57 - D-637: owner laptop keeps a daily copy of the database, APEX apps and documents
+- 2026-12-10 19:23 - D-633: HandsetPrime menu - detail items shown as a simple list under each main tile, sub-groups indented
