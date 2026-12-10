@@ -185,3 +185,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-07 21:01 - D-630: HandsetPrime sale on one screen - phone sold, old phone taken in exchange, money and commission to staff all on the same page
 - 2026-12-08 11:34 - D-632: HandsetPrime purchase bill on one screen - supplier, phones bought and payment on the same page
 - 2026-12-10 11:23 - D-633: Data Guard switchover scripts for Contabo and Hostinger (written, not installed)
+- 2026-12-10 13:12 - D-635: owner guide (Word) for failover and going back
