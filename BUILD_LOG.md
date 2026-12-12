@@ -191,3 +191,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-12 12:29 - D-661: class tile labels and student page attendance on top
 - 2026-12-12 12:54 - D-662: student attendance month calendar
 - 2026-12-12 13:44 - D-665: Urdu dashboard labels, tiles and line heights
+- 2026-12-12 16:09 - D-667: full app sweep and text fit fixes
