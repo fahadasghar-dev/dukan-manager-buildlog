@@ -193,3 +193,4 @@ Every change to Dukan Manager, with its date. Client names are hidden and the so
 - 2026-12-12 13:44 - D-665: Urdu dashboard labels, tiles and line heights
 - 2026-12-12 16:09 - D-667: full app sweep and text fit fixes
 - 2026-12-13 20:26 - D-668: partnership ledger in the admin app
+- 2026-12-13 23:23 - D-669d: workspace admin account unlocked
